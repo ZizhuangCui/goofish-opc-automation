@@ -4,7 +4,7 @@
 
 `goofish-opc-automation` 不是单点的自动回复脚本，而是一个围绕闲鱼经营流程设计的 Web 工作台。它计划将客服值守、商品管理、议价辅助、发布擦亮、库存利润、风控提醒和每日复盘整合到同一个可扩展系统里，帮助小团队减少重复劳动和运营决策消耗。
 
-![Web Console](assets/web-console.svg)
+![Web Console](assets/web-console.png)
 
 ## 产品定位
 
